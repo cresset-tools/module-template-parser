@@ -9,10 +9,13 @@ still move between minor versions.
 
 Entries say what changed and why it mattered. A line that only names a file has been left out.
 
-## [Unreleased]
+## [0.4.0] - 2026-12-01
 
 The move to [Mage-OS Lab](https://github.com/mage-os-lab/module-template-parser), under the
 lab's naming, the fixes from a whole-project review before the donation, and Mage-OS 3.6.0.
+Verified on Mage-OS 4.0.0, which ships 3.6.0's filter unchanged: with compiled DI, Parser mode
+rendered a store's emails, CMS blocks and pages, and addresses byte for byte as Magento's
+filter did, and Shadow mode recorded no divergence.
 
 ### Added
 
@@ -296,7 +299,7 @@ lab's naming, the fixes from a whole-project review before the donation, and Mag
   current Mage-OS" job reported. With the registry handed in, 3.6.0 records the old corpus
   byte for byte as 3.5.0 did.
 
-### Upgrading from cresset/module-template-parser 0.3.0
+### Upgrading from cresset/module-template-parser 0.3
 
 On a store that runs the old module, in this order:
 

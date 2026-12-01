@@ -89,7 +89,7 @@ it. Parser mode runs the compatible posture, which is why that is the CLI's defa
 
 The package is a `magento2-module` with `registration.php` and `etc/`, so
 `bin/magento setup:upgrade` after the `composer require` above adds it to `app/etc/config.php`.
-It runs on Magento Open Source 2.4.x and on Mage-OS; where the host has Mage-OS's
+It runs on Magento Open Source 2.4.7 and later and on Mage-OS; where the host has Mage-OS's
 `BlockDirectivePolicy`, `{{block}}` uses it. A store on the old `cresset/module-template-parser`
 package follows the [upgrade steps in the changelog](CHANGELOG.md) - the two packages conflict.
 **Installing it changes no rendering behaviour.** The module wires its plugin on install, and
@@ -593,7 +593,9 @@ Quirks it does not reproduce:
 ### Which legacy filter?
 
 Compatible mode matches Mage-OS 3.5.0 and 3.6.0, each on its own terms, and the corpus is
-recorded against both - see [the parity corpus](CONTRIBUTING.md#the-parity-corpus).
+recorded against both - see [the parity corpus](CONTRIBUTING.md#the-parity-corpus). Mage-OS
+4.0.0 ships 3.6.0's filter unchanged and runs as 3.6.0. Magento 2.4.5 and other releases that
+cannot run PHP 8.3 are not supported.
 
 Mage-OS shipped the [StyleSmuggler](https://sansec.io/research/stylesmuggler-0day) hardening
 in 3.5.0. Part of it, `Template\DirectiveOutputNeutralizer`, encodes `{{` in resolved directive
