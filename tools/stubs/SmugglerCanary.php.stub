@@ -1,5 +1,0 @@
-<?php
-declare(strict_types=1);
-// Declared in a *.php.stub so Magento's DI scanners never see it - see harness.php.
-
-final class Canary { public static array $hits = []; }
